@@ -1,0 +1,27 @@
+name: Benchmark result
+description: Share how an open model runs on your laptop (or ask for a machine to be added)
+title: "[bench] "
+labels: ["benchmark"]
+body:
+  - type: markdown
+    value: |
+      The fastest way to contribute a result is a PR with the JSON from
+      `freehold bench --github your-handle` copied into `benchmarks/results/`.
+      Use this issue if something blocked you, or to claim a machine.
+  - type: input
+    id: machine
+    attributes:
+      label: Machine
+      placeholder: "MacBook Air M3, 24GB / RTX 4070 laptop, 8GB VRAM, 32GB RAM"
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      placeholder: "qwen3-vl:8b"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      placeholder: "AC or battery? Thermals? Anything surprising?"
