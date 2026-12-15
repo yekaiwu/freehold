@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "freehold-ai"
+version = "0.1.0"
+description = "Own your AI, don't rent it: ChatGPT on your laptop, one command to a private, vision-capable local LLM that fits your hardware — plus open benchmarks from real consumer laptops."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Wu Yekai" }]
+keywords = ["llm", "local-llm", "ollama", "llama.cpp", "qwen", "vision", "benchmark", "chatgpt-alternative"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+freehold = "freehold.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yekaiwu/freehold"
+Repository = "https://github.com/yekaiwu/freehold"
+Issues = "https://github.com/yekaiwu/freehold/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+freehold = ["models.json", "static/*"]
