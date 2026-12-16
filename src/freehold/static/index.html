@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freehold — own your AI, don't rent it</title>
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --panel2:#1c2330; --border:#2a3242;
+    --text:#e6edf3; --muted:#8b98a9; --accent:#4f7cff; --accent2:#7aa2ff;
+    --user:#1f3a6e; --radius:14px;
+  }
+  @media (prefers-color-scheme: light){
+    :root{--bg:#f7f8fa;--panel:#ffffff;--panel2:#eef1f6;--border:#dde3ec;
+      --text:#17202b;--muted:#63707f;--user:#dbe7ff;}
+  }
+  *{box-sizing:border-box;margin:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;
+    background:var(--bg);color:var(--text);height:100dvh;display:flex;overflow:hidden}
+  /* sidebar */
+  #side{width:264px;background:var(--panel);border-right:1px solid var(--border);
+    display:flex;flex-direction:column;padding:14px;gap:10px}
+  #logo{font-size:19px;font-weight:700;letter-spacing:-.02em}
+  #logo span{color:var(--accent)}
+  #tagline{font-size:12px;color:var(--muted);margin-top:2px}
+  #newchat{background:var(--accent);color:#fff;border:0;border-radius:10px;
+    padding:10px;font-size:14px;font-weight:600;cursor:pointer}
+  #newchat:hover{background:var(--accent2)}
+  #chats{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:4px}
+  .chatitem{padding:9px 10px;border-radius:9px;cursor:pointer;font-size:13.5px;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
+  .chatitem:hover{background:var(--panel2);color:var(--text)}
+  .chatitem.active{background:var(--panel2);color:var(--text)}
+  #hw{font-size:11.5px;color:var(--muted);border-top:1px solid var(--border);padding-top:10px;line-height:1.5}
+  #hw b{color:var(--text)}
+  /* main */
+  #main{flex:1;display:flex;flex-direction:column;min-width:0}
+  #topbar{display:flex;align-items:center;gap:10px;padding:12px 18px;
+    border-bottom:1px solid var(--border);background:var(--panel)}
+  select{background:var(--panel2);color:var(--text);border:1px solid var(--border);
+    border-radius:9px;padding:7px 10px;font-size:13.5px;max-width:320px}
+  #status{font-size:12.5px;color:var(--muted)}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3fb950;margin-right:5px}
+  .dot.off{background:#f85149}
+  #msgs{flex:1;overflow-y:auto;padding:26px 18px}
+  .wrap{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+  .msg{line-height:1.65;font-size:15.5px;word-wrap:break-word}
+  .msg.user{align-self:flex-end;background:var(--user);padding:11px 16px;
+    border-radius:18px 18px 4px 18px;max-width:82%}
+  .msg.assistant{align-self:stretch}
+  .msg img.attached{max-width:280px;border-radius:10px;display:block;margin-bottom:8px}
+  .msg pre{background:var(--panel);border:1px solid var(--border);border-radius:10px;
+    padding:13px;overflow-x:auto;font-size:13.5px;margin:10px 0}
+  .msg code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em}
+  .msg p{margin:0 0 10px}.msg ul,.msg ol{margin:0 0 10px 22px}
+  .stats{font-size:11.5px;color:var(--muted);margin-top:6px}
+  .thinking{color:var(--muted);font-size:13.5px;border-left:3px solid var(--border);
+    padding:4px 0 4px 12px;margin-bottom:10px;white-space:pre-wrap}
+  #empty{text-align:center;margin-top:12vh;color:var(--muted)}
+  #empty h1{font-size:30px;color:var(--text);letter-spacing:-.02em;margin-bottom:8px}
+  .chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+  .chip{border:1px solid var(--border);background:var(--panel);color:var(--text);
+    border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer}
+  .chip:hover{border-color:var(--accent)}
+  /* composer */
+  #composer{padding:14px 18px 18px}
+  #box{max-width:780px;margin:0 auto;background:var(--panel);border:1px solid var(--border);
+    border-radius:18px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+  #box:focus-within{border-color:var(--accent)}
+  #thumbs{display:none;gap:8px;flex-wrap:wrap}
+  #thumbs img{height:56px;border-radius:8px}
+  #row{display:flex;gap:8px;align-items:flex-end}
+  textarea{flex:1;background:none;border:0;outline:0;color:var(--text);resize:none;
+    font:inherit;font-size:15.5px;max-height:180px;padding:6px 2px}
+  .iconbtn{background:var(--panel2);border:1px solid var(--border);color:var(--text);
+    width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:17px;flex:none}
+  #send{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+  #send:disabled{opacity:.45;cursor:default}
+  #hint{max-width:780px;margin:8px auto 0;font-size:11.5px;color:var(--muted);text-align:center}
+  @media (max-width:720px){#side{display:none}}
+</style>
+</head>
+<body>
+<aside id="side">
+  <div><div id="logo">Free<span>hold</span></div>
+  <div id="tagline">Own your AI. Don't rent it.<br>No account · no cloud · no telemetry</div></div>
+  <button id="newchat">+ New chat</button>
+  <div id="chats"></div>
+  <div id="hw">Detecting hardware…</div>
+</aside>
+
+<main id="main">
+  <div id="topbar">
+    <select id="model" title="Model"></select>
+    <span id="status"></span>
+  </div>
+  <div id="msgs"><div class="wrap" id="wrap"></div></div>
+  <div id="composer">
+    <div id="box">
+      <div id="thumbs"></div>
+      <div id="row">
+        <button class="iconbtn" id="attach" title="Attach image (or paste / drag &amp; drop)">＋</button>
+        <input type="file" id="file" accept="image/*" multiple hidden>
+        <textarea id="input" rows="1" placeholder="Message your local model…  (attach an image to use vision)"></textarea>
+        <button class="iconbtn" id="send" title="Send">↑</button>
+      </div>
+    </div>
+    <div id="hint">Everything runs locally via Ollama / llama.cpp. Your chats are stored only in this browser.</div>
+  </div>
+</main>
+
+<script>
+const $ = s => document.querySelector(s);
+let chats = JSON.parse(localStorage.getItem("freehold-chats") || "[]");
+let currentId = null, pendingImages = [], streaming = null, catalog = [];
+
+function save(){ localStorage.setItem("freehold-chats", JSON.stringify(chats)); }
+function current(){ return chats.find(c => c.id === currentId); }
+function esc(s){ return s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+/* tiny markdown: code blocks, inline code, bold, lists, paragraphs */
+function md(text){
+  const blocks = [];
+  text = text.replace(/```(\w*)\n([\s\S]*?)(```|$)/g, (_,l,c)=>{ blocks.push(c); return `\u0001${blocks.length-1}\u0001`; });
+  let html = esc(text)
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
+    .replace(/^[-*] (.+)$/gm, "<li>$1</li>")
+    .replace(/(<li>[\s\S]*?<\/li>)(?!\s*<li>)/g, "<ul>$1</ul>")
+    .split(/\n{2,}/).map(p => p.startsWith("<ul>") ? p : `<p>${p.replace(/\n/g,"<br>")}</p>`).join("");
+  return html.replace(/\u0001(\d+)\u0001/g, (_,i)=>`<pre><code>${esc(blocks[i])}</code></pre>`);
+}
+
+function renderSidebar(){
+  $("#chats").innerHTML = chats.map(c =>
+    `<div class="chatitem ${c.id===currentId?"active":""}" data-id="${c.id}">${esc(c.title||"New chat")}</div>`).join("");
+  document.querySelectorAll(".chatitem").forEach(el =>
+    el.onclick = () => { currentId = el.dataset.id; renderSidebar(); renderMessages(); });
+}
+
+function renderMessages(){
+  const wrap = $("#wrap"), chat = current();
+  if(!chat || !chat.messages.length){
+    wrap.innerHTML = `<div id="empty"><h1>What can your laptop do?</h1>
+      <div>Ask anything, or drop in an image — it never leaves this machine.</div>
+      <div class="chips">
+        <button class="chip">Explain quantum computing simply</button>
+        <button class="chip">Write a Python script to rename files by date</button>
+        <button class="chip">What's in this image? (attach one first)</button>
+        <button class="chip">Draft a polite email declining a meeting</button>
+      </div></div>`;
+    document.querySelectorAll(".chip").forEach(ch => ch.onclick = () => {
+      $("#input").value = ch.textContent.replace(" (attach one first)",""); send();
+    });
+    return;
+  }
+  wrap.innerHTML = chat.messages.map(m => {
+    const imgs = (m.images||[]).map(i=>`<img class="attached" src="data:image/png;base64,${i}">`).join("");
+    const think = m.thinking ? `<div class="thinking">${esc(m.thinking)}</div>` : "";
+    const stats = m.stats ? `<div class="stats">${m.stats}</div>` : "";
+    return `<div class="msg ${m.role}">${imgs}${think}${m.role==="user" ? esc(m.content) : md(m.content)}${stats}</div>`;
+  }).join("");
+  $("#msgs").scrollTop = $("#msgs").scrollHeight;
+}
+
+function newChat(){
+  const chat = {id: Date.now().toString(36), title: "", messages: []};
+  chats.unshift(chat); currentId = chat.id; save(); renderSidebar(); renderMessages();
+  $("#input").focus();
+}
+$("#newchat").onclick = newChat;
+
+async function loadStatus(){
+  try{
+    const s = await (await fetch("/api/status")).json();
+    catalog = s.catalog;
+    $("#hw").innerHTML = `<b>${esc(s.hardware.label)}</b><br>
+      ~${s.hardware.usable_memory_gb}GB usable for models`;
+    const sel = $("#model");
+    const installed = s.installed_models;
+    if(installed.length){
+      sel.innerHTML = installed.map(m =>
+        `<option value="${esc(m.id)}" data-backend="${m.backend}">${esc(m.id)}${m.size_gb?` · ${m.size_gb}GB`:""}</option>`).join("");
+      $("#status").innerHTML = `<span class="dot"></span>Local · ${s.ollama.available ? "Ollama v"+s.ollama.version : "llama.cpp"}`;
+    } else {
+      const fitting = catalog.filter(v => v.fits);
+      sel.innerHTML = fitting.map(v =>
+        `<option value="${esc(v.model.ollama_tag)}" data-backend="ollama" data-pull="1">${esc(v.model.name)} — download ${v.model.download_gb}GB</option>`).join("");
+      $("#status").innerHTML = s.ollama.available
+        ? `<span class="dot"></span>No model yet — pick one, it downloads once, then works offline`
+        : `<span class="dot off"></span>Ollama not running — run <code>freehold</code> in a terminal`;
+    }
+  }catch(e){ $("#status").textContent = "Server unreachable"; }
+}
+
+function addImages(files){
+  for(const f of files){
+    if(!f.type.startsWith("image/")) continue;
+    const reader = new FileReader();
+    reader.onload = () => {
+      pendingImages.push(reader.result.split(",")[1]);
+      $("#thumbs").style.display = "flex";
+      $("#thumbs").innerHTML = pendingImages.map(i=>`<img src="data:image/png;base64,${i}">`).join("");
+    };
+    reader.readAsDataURL(f);
+  }
+}
+$("#attach").onclick = () => $("#file").click();
+$("#file").onchange = e => addImages(e.target.files);
+document.addEventListener("paste", e => addImages(e.clipboardData.files));
+document.addEventListener("dragover", e => e.preventDefault());
+document.addEventListener("drop", e => { e.preventDefault(); addImages(e.dataTransfer.files); });
+
+async function ensureModel(){
+  const opt = $("#model").selectedOptions[0];
+  if(!opt || !opt.dataset.pull) return true;
+  $("#status").textContent = `Downloading ${opt.value}… (one-time)`;
+  const res = await fetch("/api/pull", {method:"POST", headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({model: opt.value})});
+  const reader = res.body.getReader(), dec = new TextDecoder(); let buf = "";
+  while(true){
+    const {done, value} = await reader.read(); if(done) break;
+    buf += dec.decode(value);
+    for(const line of buf.split("\n\n")){ /* progress lines */
+      if(!line.startsWith("data:")) continue;
+      try{ const p = JSON.parse(line.slice(5));
+        if(p.total && p.completed)
+          $("#status").textContent = `Downloading ${opt.value}: ${Math.round(p.completed*100/p.total)}%`;
+        if(p.type === "error"){ $("#status").textContent = "Download failed: " + p.error; return false; }
+      }catch(_){}
+    }
+    buf = buf.slice(buf.lastIndexOf("\n\n")+2);
+  }
+  await loadStatus();
+  return true;
+}
+
+async function send(){
+  const text = $("#input").value.trim();
+  if((!text && !pendingImages.length) || streaming) return;
+  if(!current()) newChat();
+  const chat = current();
+  chat.messages.push({role:"user", content:text || "What's in this image?", images:pendingImages});
+  if(!chat.title) chat.title = (text || "Image chat").slice(0, 42);
+  pendingImages = []; $("#thumbs").style.display = "none"; $("#thumbs").innerHTML = "";
+  $("#input").value = ""; $("#input").style.height = "auto";
+  save(); renderSidebar(); renderMessages();
+
+  if(!await ensureModel()) return;
+  const opt = $("#model").selectedOptions[0];
+  const reply = {role:"assistant", content:"", thinking:"", stats:""};
+  chat.messages.push(reply); renderMessages();
+  $("#send").disabled = true; streaming = reply;
+  const t0 = performance.now(); let ttft = null;
+
+  try{
+    const history = chat.messages.slice(0,-1).map(m =>
+      ({role:m.role, content:m.content, ...(m.images?.length ? {images:m.images} : {})}));
+    const res = await fetch("/api/chat", {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({model: opt.value, backend: opt.dataset.backend, messages: history})});
+    const reader = res.body.getReader(), dec = new TextDecoder(); let buf = "";
+    while(true){
+      const {done, value} = await reader.read(); if(done) break;
+      buf += dec.decode(value);
+      const parts = buf.split("\n\n"); buf = parts.pop();
+      for(const line of parts){
+        if(!line.startsWith("data:")) continue;
+        const ev = JSON.parse(line.slice(5));
+        if(ev.type === "token"){ if(ttft===null) ttft = (performance.now()-t0)/1000; reply.content += ev.content; }
+        if(ev.type === "thinking") reply.thinking += ev.content;
+        if(ev.type === "error") reply.content += `\n\n⚠️ ${ev.error}`;
+        if(ev.type === "done" && ev.stats){
+          const s = ev.stats, bits = [];
+          if(s.decode_tok_s) bits.push(`${s.decode_tok_s} tok/s`);
+          if(ttft !== null) bits.push(`first token ${ttft.toFixed(2)}s`);
+          if(s.output_tokens) bits.push(`${s.output_tokens} tokens`);
+          bits.push(opt.value);
+          reply.stats = bits.join(" · ");
+        }
+        renderMessages();
+      }
+    }
+  }catch(e){ reply.content += `\n\n⚠️ ${e.message}`; }
+  streaming = null; $("#send").disabled = false;
+  save(); renderMessages();
+}
+$("#send").onclick = send;
+$("#input").addEventListener("keydown", e => {
+  if(e.key === "Enter" && !e.shiftKey){ e.preventDefault(); send(); }
+});
+$("#input").addEventListener("input", e => {
+  e.target.style.height = "auto";
+  e.target.style.height = Math.min(e.target.scrollHeight, 180) + "px";
+});
+
+if(chats.length) currentId = chats[0].id;
+renderSidebar(); renderMessages(); loadStatus();
+</script>
+</body>
+</html>
