@@ -1,0 +1,367 @@
+track,id,passed,truncated,completion_tokens,wall_s,detail
+gpqa,rec0VuKUjt1SZ7NYv#0,True,False,805,12.49,domain=Physics gold=C pred=C
+gpqa,rec0wZvZgiz320KRs#0,True,False,598,11.26,domain=Physics gold=A pred=A
+gpqa,rec2ZTsqazBZ3LTWZ#0,True,False,729,13.07,domain=Biology gold=A pred=A
+gpqa,rec4L69T0Y1AS4AFS#0,True,False,19145,253.29,domain=Biology gold=A pred=A
+gpqa,rec4UqStf9WUVif1f#0,True,False,773,14.15,domain=Physics gold=A pred=A
+gpqa,rec527dNeEtWJrYNl#0,True,False,2886,52.62,domain=Biology gold=A pred=A
+gpqa,rec5eA17Qr1ucNLUf#0,True,False,1023,18.78,domain=Physics gold=A pred=A
+gpqa,recAYkd96NNuNl1Ei#0,False,False,358,5.53,domain=Biology gold=C pred=B
+gpqa,recBtVK8rBVtIlXDq#0,True,False,673,12.23,domain=Biology gold=A pred=A
+gpqa,recD8oX1KevFbl7bL#0,True,False,3995,62.01,domain=Biology gold=C pred=C
+gpqa,recDDxpS9s8cwkqfq#0,True,False,7036,106.55,domain=Chemistry gold=D pred=D
+gpqa,recDytVnNYZe2HuUU#0,True,False,2206,35.14,domain=Physics gold=C pred=C
+gpqa,recGee5m84dg5FZkc#0,True,False,4025,60.94,domain=Chemistry gold=B pred=B
+gpqa,recHVUd2DkoKfedJZ#0,True,False,1682,25.43,domain=Chemistry gold=C pred=C
+gpqa,recINSFEYLCyyd08m#0,True,False,1214,18.51,domain=Chemistry gold=B pred=B
+gpqa,recIOlKBsOeEcgkA1#0,True,False,698,10.85,domain=Biology gold=C pred=C
+gpqa,recJpyGtGIsxulevT#0,True,False,1093,16.77,domain=Physics gold=D pred=D
+gpqa,recKm6LNWykGapmCr#0,True,False,1039,19.0,domain=Physics gold=D pred=D
+gpqa,recLAgwx9vbgB5EHk#0,True,False,2957,53.64,domain=Chemistry gold=A pred=A
+gpqa,recNAiPUKOulQbKVP#0,True,False,355,5.48,domain=Physics gold=D pred=D
+gpqa,recNu3MXkvWUzHZr9#0,True,False,947,14.47,domain=Physics gold=C pred=C
+gpqa,recNuT2oSnO86bxOx#0,True,False,646,11.82,domain=Chemistry gold=A pred=A
+gpqa,recOkA2zsy4GSMD9R#0,True,False,3306,50.15,domain=Chemistry gold=C pred=C
+gpqa,recOvqPKUtyy9ISA1#0,True,False,21014,381.28,domain=Chemistry gold=D pred=D
+gpqa,recPL4ZPpVYxgMu57#0,True,False,556,8.46,domain=Physics gold=A pred=A
+gpqa,recRZjaElf8ft7xTq#0,True,False,1470,22.1,domain=Physics gold=A pred=A
+gpqa,recUBgVlkKzcRPDdK#0,True,False,9400,142.51,domain=Biology gold=C pred=C
+gpqa,recVvpD8miVjmmyfe#0,False,True,40960,511.69,domain=Biology gold=C pred=None
+gpqa,recWPMm91mGDLXONm#0,True,False,1669,26.88,domain=Chemistry gold=C pred=C
+gpqa,recWXwn9v4IG9ZrM6#0,True,False,408,6.54,domain=Physics gold=D pred=D
+gpqa,recXsYa3i2UhGF5fe#0,True,False,4605,69.37,domain=Chemistry gold=D pred=D
+gpqa,recXsuOHRBLcyenF2#0,True,False,384,7.34,domain=Physics gold=B pred=B
+gpqa,recYCMJWH7IpcdqwE#0,True,False,6407,96.81,domain=Chemistry gold=C pred=C
+gpqa,recYt8xx80OTyDsL0#0,True,False,403,7.46,domain=Biology gold=D pred=D
+gpqa,recZSGUkn56v9kEp1#0,False,False,7374,134.27,domain=Chemistry gold=D pred=A
+gpqa,recZdZxsN0AxDx0pB#0,True,False,1366,24.89,domain=Biology gold=B pred=B
+gpqa,recafnH3RRnMBXEb1#0,True,False,354,5.42,domain=Biology gold=C pred=C
+gpqa,recakFKZioXUuldcd#0,True,False,21884,343.59,domain=Chemistry gold=A pred=A
+gpqa,reccVFW11Elovnf8T#0,True,False,7271,130.97,domain=Biology gold=B pred=B
+gpqa,recclFbsjbaiVVnnV#0,False,False,10143,222.76,domain=Chemistry gold=A pred=D
+gpqa,recf6ayQmL1SxKbvW#0,False,False,679,12.35,domain=Biology gold=B pred=D
+gpqa,recfTlTMjZBuOducT#0,True,False,1375,20.77,domain=Physics gold=B pred=B
+gpqa,recgXxEgllSGEpELP#0,True,False,8400,131.56,domain=Physics gold=C pred=C
+gpqa,recixxJmdux0d8LZQ#0,True,False,825,12.94,domain=Chemistry gold=A pred=A
+gpqa,recmwwQJnx7ll7bqL#0,True,False,357,6.54,domain=Physics gold=A pred=A
+gpqa,recnGEpF1srQpaqWq#0,True,False,8167,147.02,domain=Chemistry gold=D pred=D
+gpqa,recnTTKdBzfuoZ7w7#0,False,True,40960,642.48,domain=Biology gold=C pred=None
+gpqa,recqLRu4BcJvlSANc#0,True,False,447,6.75,domain=Chemistry gold=A pred=A
+gpqa,recr3VHM4zYf6dMFY#0,True,False,9042,187.86,domain=Chemistry gold=B pred=B
+gpqa,recrNbtgTNoabJJi6#0,True,False,1259,22.72,domain=Chemistry gold=B pred=B
+gpqa,recrs0kUo7Ua1xhKO#0,True,False,585,8.8,domain=Physics gold=D pred=D
+gpqa,recuYEkVjdVUwA3c0#0,True,False,608,11.06,domain=Physics gold=A pred=A
+gpqa,recw4rROcnHKNZhtK#0,False,False,949,14.74,domain=Biology gold=B pred=A
+gpqa,recypVp2NmPlBKVTp#0,True,False,374,6.91,domain=Biology gold=A pred=A
+gpqa,reczQ4I0VpENdMtIj#0,True,False,749,11.8,domain=Biology gold=D pred=D
+evalplus,HumanEval/1,True,False,379,7.08,humaneval base=True
+evalplus,HumanEval/101,True,False,537,8.08,humaneval base=True
+evalplus,HumanEval/104,True,False,492,7.48,humaneval base=True
+evalplus,HumanEval/106,True,False,814,12.19,humaneval base=True
+evalplus,HumanEval/108,True,False,772,11.68,humaneval base=True
+evalplus,HumanEval/109,True,False,1024,15.56,humaneval base=True
+evalplus,HumanEval/110,True,False,1033,15.2,humaneval base=True
+evalplus,HumanEval/115,True,False,1184,17.74,humaneval base=True
+evalplus,HumanEval/119,True,False,890,15.54,humaneval base=True
+evalplus,HumanEval/12,True,False,344,6.41,humaneval base=True
+evalplus,HumanEval/121,True,False,518,7.81,humaneval base=True
+evalplus,HumanEval/123,True,False,1308,24.28,humaneval base=True
+evalplus,HumanEval/128,True,False,511,7.61,humaneval base=True
+evalplus,HumanEval/131,True,False,743,13.66,humaneval base=True
+evalplus,HumanEval/132,False,False,4610,68.58,humaneval base=True
+evalplus,HumanEval/133,True,False,1126,16.78,humaneval base=True
+evalplus,HumanEval/134,False,False,1583,23.44,humaneval base=True
+evalplus,HumanEval/138,True,False,924,13.61,humaneval base=True
+evalplus,HumanEval/139,True,False,727,13.38,humaneval base=True
+evalplus,HumanEval/14,True,False,167,2.66,humaneval base=True
+evalplus,HumanEval/140,True,False,1017,15.3,humaneval base=True
+evalplus,HumanEval/143,True,False,871,13.09,humaneval base=True
+evalplus,HumanEval/146,True,False,964,14.28,humaneval base=True
+evalplus,HumanEval/148,True,False,817,12.27,humaneval base=True
+evalplus,HumanEval/151,False,False,1053,19.47,humaneval base=True
+evalplus,HumanEval/152,True,False,595,10.99,humaneval base=True
+evalplus,HumanEval/154,True,False,707,10.47,humaneval base=True
+evalplus,HumanEval/156,True,False,432,6.49,humaneval base=True
+evalplus,HumanEval/158,True,False,572,8.64,humaneval base=True
+evalplus,HumanEval/16,True,False,442,6.88,humaneval base=True
+evalplus,HumanEval/162,True,False,211,3.28,humaneval base=True
+evalplus,HumanEval/163,True,False,2274,34.03,humaneval base=True
+evalplus,HumanEval/17,True,False,579,8.75,humaneval base=True
+evalplus,HumanEval/19,True,False,458,7.01,humaneval base=True
+evalplus,HumanEval/2,True,False,411,6.28,humaneval base=True
+evalplus,HumanEval/20,True,False,564,8.54,humaneval base=True
+evalplus,HumanEval/21,True,False,534,9.81,humaneval base=True
+evalplus,HumanEval/22,False,False,3019,44.69,humaneval base=True
+evalplus,HumanEval/26,True,False,838,12.44,humaneval base=True
+evalplus,HumanEval/27,True,False,1117,16.58,humaneval base=True
+evalplus,HumanEval/29,True,False,258,4.83,humaneval base=True
+evalplus,HumanEval/32,False,False,16317,300.49,humaneval base=False
+evalplus,HumanEval/33,True,False,368,5.58,humaneval base=True
+evalplus,HumanEval/34,True,False,299,4.54,humaneval base=True
+evalplus,HumanEval/36,True,False,1025,15.45,humaneval base=True
+evalplus,HumanEval/39,True,False,1937,35.54,humaneval base=True
+evalplus,HumanEval/4,True,False,352,5.32,humaneval base=True
+evalplus,HumanEval/43,True,False,842,12.51,humaneval base=True
+evalplus,HumanEval/44,True,False,880,13.08,humaneval base=True
+evalplus,HumanEval/45,True,False,245,2.86,humaneval base=True
+evalplus,HumanEval/46,True,False,1205,17.8,humaneval base=True
+evalplus,HumanEval/47,True,False,3043,59.35,humaneval base=True
+evalplus,HumanEval/48,True,False,937,16.94,humaneval base=True
+evalplus,HumanEval/49,True,False,540,8.09,humaneval base=True
+evalplus,HumanEval/5,True,False,674,9.97,humaneval base=True
+evalplus,HumanEval/50,True,False,909,13.4,humaneval base=True
+evalplus,HumanEval/51,True,False,248,3.83,humaneval base=True
+evalplus,HumanEval/53,True,False,261,3.98,humaneval base=True
+evalplus,HumanEval/54,True,False,624,9.26,humaneval base=True
+evalplus,HumanEval/56,True,False,593,8.97,humaneval base=True
+evalplus,HumanEval/58,True,False,166,2.59,humaneval base=True
+evalplus,HumanEval/59,True,False,853,15.84,humaneval base=True
+evalplus,HumanEval/6,True,False,327,4.94,humaneval base=True
+evalplus,HumanEval/60,True,False,820,12.19,humaneval base=True
+evalplus,HumanEval/61,True,False,620,9.3,humaneval base=True
+evalplus,HumanEval/67,True,False,464,6.98,humaneval base=True
+evalplus,HumanEval/68,True,False,614,9.24,humaneval base=True
+evalplus,HumanEval/7,True,False,280,4.25,humaneval base=True
+evalplus,HumanEval/71,True,False,1019,15.08,humaneval base=True
+evalplus,HumanEval/73,True,False,1346,16.47,humaneval base=True
+evalplus,HumanEval/74,True,False,878,13.0,humaneval base=True
+evalplus,HumanEval/75,True,False,1758,26.29,humaneval base=True
+evalplus,HumanEval/76,False,False,6675,99.14,humaneval base=True
+evalplus,HumanEval/81,True,False,1102,16.4,humaneval base=True
+evalplus,HumanEval/82,True,False,445,6.84,humaneval base=True
+evalplus,HumanEval/83,True,False,1429,25.5,humaneval base=True
+evalplus,HumanEval/86,True,False,602,9.01,humaneval base=True
+evalplus,HumanEval/87,True,False,1114,16.91,humaneval base=True
+evalplus,HumanEval/88,True,False,645,11.61,humaneval base=True
+evalplus,HumanEval/89,True,False,1089,16.13,humaneval base=True
+evalplus,HumanEval/9,True,False,375,5.65,humaneval base=True
+evalplus,HumanEval/92,True,False,834,12.48,humaneval base=True
+evalplus,HumanEval/94,True,False,1349,19.97,humaneval base=True
+evalplus,HumanEval/95,False,False,1680,24.88,humaneval base=False
+evalplus,HumanEval/96,True,False,2356,34.96,humaneval base=True
+evalplus,HumanEval/97,True,False,775,11.63,humaneval base=True
+evalplus,HumanEval/99,False,False,1212,22.1,humaneval base=True
+evalplus,Mbpp/101,True,False,662,9.9,mbpp base=True
+evalplus,Mbpp/106,True,False,550,9.9,mbpp base=True
+evalplus,Mbpp/111,True,False,991,14.66,mbpp base=True
+evalplus,Mbpp/116,True,False,603,8.97,mbpp base=True
+evalplus,Mbpp/123,False,False,1738,25.92,mbpp base=False
+evalplus,Mbpp/127,True,False,327,5.01,mbpp base=True
+evalplus,Mbpp/128,True,False,815,12.15,mbpp base=True
+evalplus,Mbpp/140,True,False,976,14.46,mbpp base=True
+evalplus,Mbpp/165,True,False,1598,24.28,mbpp base=True
+evalplus,Mbpp/166,True,False,867,13.04,mbpp base=True
+evalplus,Mbpp/244,False,False,854,12.68,mbpp base=False
+evalplus,Mbpp/251,True,False,771,11.39,mbpp base=True
+evalplus,Mbpp/253,True,False,870,13.09,mbpp base=True
+evalplus,Mbpp/255,True,False,1562,28.71,mbpp base=True
+evalplus,Mbpp/256,True,False,1270,18.66,mbpp base=True
+evalplus,Mbpp/261,True,False,1491,22.57,mbpp base=True
+evalplus,Mbpp/267,False,False,1141,20.74,mbpp base=True
+evalplus,Mbpp/272,True,False,1086,16.38,mbpp base=True
+evalplus,Mbpp/273,True,False,482,6.09,mbpp base=True
+evalplus,Mbpp/280,True,False,1431,21.03,mbpp base=True
+evalplus,Mbpp/283,True,False,1098,16.51,mbpp base=True
+evalplus,Mbpp/285,True,False,1195,17.6,mbpp base=True
+evalplus,Mbpp/293,False,True,32768,561.81,mbpp base=False
+evalplus,Mbpp/294,False,False,3254,49.45,mbpp base=True
+evalplus,Mbpp/296,True,False,1289,23.41,mbpp base=True
+evalplus,Mbpp/300,False,False,681,10.29,mbpp base=True
+evalplus,Mbpp/301,True,False,995,18.29,mbpp base=True
+evalplus,Mbpp/310,True,False,1765,26.56,mbpp base=True
+evalplus,Mbpp/391,False,False,790,11.84,mbpp base=True
+evalplus,Mbpp/392,False,False,3123,55.5,mbpp base=False
+evalplus,Mbpp/394,True,False,978,17.45,mbpp base=True
+evalplus,Mbpp/398,False,False,1022,19.96,mbpp base=False
+evalplus,Mbpp/409,True,False,1043,15.25,mbpp base=True
+evalplus,Mbpp/414,True,False,1030,15.72,mbpp base=True
+evalplus,Mbpp/422,True,False,622,9.41,mbpp base=True
+evalplus,Mbpp/425,True,False,402,6.07,mbpp base=True
+evalplus,Mbpp/430,False,False,29742,389.63,mbpp base=False
+evalplus,Mbpp/435,True,False,402,6.0,mbpp base=True
+evalplus,Mbpp/437,True,False,1247,26.3,mbpp base=True
+evalplus,Mbpp/440,False,False,5467,79.79,mbpp base=False
+evalplus,Mbpp/445,True,False,1163,17.23,mbpp base=True
+evalplus,Mbpp/451,False,False,1058,15.55,mbpp base=True
+evalplus,Mbpp/454,True,False,915,13.7,mbpp base=True
+evalplus,Mbpp/455,False,False,933,13.87,mbpp base=True
+evalplus,Mbpp/459,False,False,1115,16.61,mbpp base=True
+evalplus,Mbpp/460,True,False,478,9.15,mbpp base=True
+evalplus,Mbpp/474,True,False,1079,15.99,mbpp base=True
+evalplus,Mbpp/476,True,False,263,4.02,mbpp base=True
+evalplus,Mbpp/558,True,False,1266,18.79,mbpp base=True
+evalplus,Mbpp/560,True,False,453,6.76,mbpp base=True
+evalplus,Mbpp/567,True,False,787,11.79,mbpp base=True
+evalplus,Mbpp/576,False,False,1628,24.39,mbpp base=True
+evalplus,Mbpp/58,True,False,451,8.36,mbpp base=True
+evalplus,Mbpp/583,False,False,1233,18.56,mbpp base=False
+evalplus,Mbpp/588,True,False,911,13.6,mbpp base=True
+evalplus,Mbpp/589,True,False,1571,28.46,mbpp base=True
+evalplus,Mbpp/591,True,False,514,7.78,mbpp base=True
+evalplus,Mbpp/592,True,False,1269,22.8,mbpp base=True
+evalplus,Mbpp/596,True,False,1552,22.8,mbpp base=True
+evalplus,Mbpp/598,True,False,1254,18.5,mbpp base=True
+evalplus,Mbpp/606,True,False,813,12.05,mbpp base=True
+evalplus,Mbpp/612,True,False,600,8.98,mbpp base=True
+evalplus,Mbpp/614,True,False,907,13.53,mbpp base=True
+evalplus,Mbpp/619,True,False,996,14.84,mbpp base=True
+evalplus,Mbpp/626,False,False,691,12.76,mbpp base=True
+evalplus,Mbpp/635,True,False,1549,23.15,mbpp base=True
+evalplus,Mbpp/639,False,False,687,10.35,mbpp base=True
+evalplus,Mbpp/72,False,False,2044,30.27,mbpp base=True
+evalplus,Mbpp/728,True,False,589,8.76,mbpp base=True
+evalplus,Mbpp/730,True,False,1303,23.85,mbpp base=True
+evalplus,Mbpp/731,True,False,560,8.27,mbpp base=True
+evalplus,Mbpp/739,False,False,3810,56.42,mbpp base=True
+evalplus,Mbpp/741,True,False,708,13.13,mbpp base=True
+evalplus,Mbpp/763,True,False,734,10.81,mbpp base=True
+evalplus,Mbpp/767,True,False,1215,21.88,mbpp base=True
+evalplus,Mbpp/771,False,False,273,4.2,mbpp base=True
+evalplus,Mbpp/775,True,False,969,14.23,mbpp base=True
+evalplus,Mbpp/778,True,False,559,8.48,mbpp base=True
+evalplus,Mbpp/791,True,False,1021,15.12,mbpp base=True
+evalplus,Mbpp/792,True,False,787,11.95,mbpp base=True
+evalplus,Mbpp/793,True,False,1038,15.32,mbpp base=True
+evalplus,Mbpp/801,False,False,1334,19.65,mbpp base=False
+evalplus,Mbpp/806,False,False,856,12.68,mbpp base=True
+evalplus,Mbpp/807,True,False,901,13.81,mbpp base=True
+evalplus,Mbpp/84,False,False,7699,114.57,mbpp base=True
+evalplus,Mbpp/90,True,False,503,7.61,mbpp base=True
+evalplus,Mbpp/91,True,False,1137,16.7,mbpp base=True
+evalplus,Mbpp/96,True,False,606,9.14,mbpp base=True
+lcb,3502,True,False,402,6.33,medium leetcode tests=42
+lcb,3562,False,False,35773,554.06,hard leetcode tests=42
+lcb,3587,True,False,1194,22.31,medium leetcode tests=42
+lcb,3591,False,False,505,8.18,medium leetcode tests=42
+lcb,3603,True,False,6363,96.84,hard leetcode tests=42
+lcb,3604,True,False,1459,26.41,hard leetcode tests=43
+lcb,3605,False,False,1368,21.67,easy leetcode tests=33
+lcb,3608,False,False,6324,98.28,hard leetcode tests=43
+lcb,3612,True,False,493,7.76,easy leetcode tests=33
+lcb,3613,False,False,1301,20.37,medium leetcode tests=43
+lcb,3616,True,False,20940,386.41,easy leetcode tests=33
+lcb,3617,True,False,1656,25.26,easy leetcode tests=34
+lcb,3622,True,False,2267,43.84,medium leetcode tests=42
+lcb,3625,True,False,520,7.95,easy leetcode tests=33
+lcb,3626,True,False,188,3.78,easy leetcode tests=33
+lcb,3629,True,False,1845,28.3,medium leetcode tests=42
+lcb,3636,True,False,98,1.67,easy leetcode tests=33
+lcb,3637,True,False,12902,196.37,hard leetcode tests=43
+lcb,3638,False,True,49152,924.33,hard leetcode tests=None
+lcb,3644,True,False,187,3.26,easy leetcode tests=34
+lcb,3646,True,False,1834,29.04,hard leetcode tests=42
+lcb,3648,True,False,27476,528.26,hard leetcode tests=42
+lcb,3649,True,False,1247,19.69,medium leetcode tests=42
+lcb,3651,True,False,357,7.55,easy leetcode tests=33
+lcb,3655,True,False,22378,348.16,medium leetcode tests=43
+lcb,3657,False,False,753,11.81,medium leetcode tests=43
+lcb,3658,False,True,49152,633.33,hard leetcode tests=None
+lcb,3659,True,False,1925,30.17,medium leetcode tests=43
+lcb,3674,False,True,49152,765.73,hard leetcode tests=None
+lcb,3677,False,False,1631,31.63,medium leetcode tests=42
+lcb,3681,True,False,1264,19.04,medium leetcode tests=43
+lcb,3682,True,False,682,10.35,hard leetcode tests=43
+lcb,3683,True,False,600,9.08,medium leetcode tests=42
+lcb,3685,True,False,131,2.11,easy leetcode tests=33
+lcb,3688,False,False,34286,531.6,hard leetcode tests=42
+lcb,3701,False,True,49152,764.79,hard leetcode tests=None
+lcb,3702,True,False,369,6.91,easy leetcode tests=34
+lcb,3704,True,False,144,2.87,easy leetcode tests=34
+lcb,3705,False,False,532,8.55,easy leetcode tests=34
+lcb,3708,True,False,408,6.39,easy leetcode tests=34
+lcb,3714,True,False,6294,95.99,medium leetcode tests=43
+lcb,3716,True,False,32290,512.63,medium leetcode tests=43
+lcb,3717,False,False,8458,133.84,hard leetcode tests=42
+lcb,3725,True,False,6163,93.74,hard leetcode tests=42
+lcb,3736,True,False,231,3.69,easy leetcode tests=34
+lcb,3737,True,False,6572,121.9,medium leetcode tests=42
+lcb,3759,True,False,1554,23.6,medium leetcode tests=42
+lcb,3760,True,False,1383,21.57,medium leetcode tests=43
+lcb,3762,False,True,49152,770.7,hard leetcode tests=None
+lcb,3764,True,False,1106,17.02,medium leetcode tests=42
+lcb,3765,False,False,572,8.93,hard leetcode tests=42
+lcb,3768,True,False,93,1.66,easy leetcode tests=33
+lcb,3773,True,False,600,9.14,easy leetcode tests=33
+lcb,3776,True,False,23400,435.08,medium leetcode tests=42
+lcb,3777,False,True,49152,772.8,hard leetcode tests=None
+lcb,3778,True,False,77,1.37,easy leetcode tests=33
+lcb,3779,False,False,11178,174.82,medium leetcode tests=42
+lcb,3781,False,True,49152,751.55,hard leetcode tests=None
+lcb,3783,True,False,5045,78.05,hard leetcode tests=43
+lcb,3784,True,False,25802,398.74,hard leetcode tests=42
+lcb,3788,True,False,917,14.66,easy leetcode tests=34
+lcb,3789,True,False,27983,444.24,hard leetcode tests=42
+lcb,3791,False,False,748,11.79,medium leetcode tests=42
+lcb,3793,True,False,8946,139.5,medium leetcode tests=44
+lcb,3799,True,False,264,4.91,easy leetcode tests=35
+lcb,3817,True,False,57,1.28,easy leetcode tests=33
+lcb,3832,True,False,199,3.48,easy leetcode tests=33
+lcb,abc374_b,True,False,133,2.89,easy atcoder tests=25
+lcb,abc374_c,True,False,972,17.69,medium atcoder tests=30
+lcb,abc374_d,False,False,3200,49.81,medium atcoder tests=44
+lcb,abc374_g,False,False,5062,77.08,hard atcoder tests=43
+lcb,abc376_d,True,False,1666,25.86,medium atcoder tests=39
+lcb,abc377_c,True,False,8246,151.68,medium atcoder tests=35
+lcb,abc378_a,True,False,147,2.37,easy atcoder tests=43
+lcb,abc378_e,True,False,1630,25.31,hard atcoder tests=42
+lcb,abc378_f,False,False,15535,282.38,hard atcoder tests=43
+lcb,abc379_a,True,False,110,2.28,easy atcoder tests=42
+lcb,abc379_c,False,False,2429,36.72,medium atcoder tests=42
+lcb,abc379_d,False,False,4733,72.03,medium atcoder tests=42
+lcb,abc379_e,True,False,19187,305.99,hard atcoder tests=42
+lcb,abc380_c,True,False,2033,31.95,medium atcoder tests=42
+lcb,abc380_e,True,False,21669,332.03,hard atcoder tests=41
+lcb,abc381_c,True,False,645,10.4,medium atcoder tests=43
+lcb,abc382_a,False,False,91,1.8,easy atcoder tests=43
+lcb,abc382_c,True,False,643,10.09,medium atcoder tests=43
+lcb,abc383_a,True,False,167,2.94,easy atcoder tests=43
+lcb,abc384_a,True,False,92,1.59,easy atcoder tests=44
+lcb,abc384_b,True,False,194,3.98,easy atcoder tests=43
+lcb,abc384_c,True,False,245,4.22,medium atcoder tests=43
+lcb,abc384_e,True,False,24864,383.64,hard atcoder tests=43
+lcb,abc385_b,True,False,373,7.67,easy atcoder tests=43
+lcb,abc385_c,True,False,32592,513.54,medium atcoder tests=43
+lcb,abc385_d,True,False,9494,145.39,hard atcoder tests=42
+lcb,abc386_a,True,False,161,2.8,easy atcoder tests=45
+lcb,abc386_d,True,False,2242,34.24,hard atcoder tests=44
+lcb,abc387_a,True,False,56,1.11,easy atcoder tests=44
+lcb,abc387_b,True,False,183,3.14,easy atcoder tests=43
+lcb,abc388_b,True,False,158,2.63,easy atcoder tests=42
+lcb,abc388_g,False,False,24935,459.63,hard atcoder tests=42
+lcb,abc389_a,True,False,42,0.82,easy atcoder tests=42
+lcb,abc389_b,True,False,77,1.46,easy atcoder tests=42
+lcb,abc389_d,True,False,1792,33.77,medium atcoder tests=43
+lcb,abc390_b,True,False,355,5.77,easy atcoder tests=43
+lcb,abc390_d,False,False,35407,559.5,medium atcoder tests=43
+lcb,abc391_f,False,True,49152,782.08,hard atcoder tests=None
+lcb,abc392_b,True,False,142,2.33,easy atcoder tests=43
+lcb,abc393_a,True,False,166,2.75,easy atcoder tests=42
+lcb,abc393_d,True,False,2646,40.73,hard atcoder tests=43
+lcb,abc394_a,True,False,71,1.24,easy atcoder tests=43
+lcb,abc394_c,True,False,4216,79.38,medium atcoder tests=43
+lcb,abc394_d,True,False,169,3.05,medium atcoder tests=43
+lcb,abc395_a,True,False,89,1.87,easy atcoder tests=43
+lcb,abc396_b,True,False,198,3.37,easy atcoder tests=42
+lcb,abc396_c,True,False,2624,39.85,medium atcoder tests=43
+lcb,abc396_e,False,False,1609,25.45,hard atcoder tests=43
+lcb,abc397_a,True,False,161,3.17,easy atcoder tests=43
+lcb,abc397_c,True,False,1001,15.86,medium atcoder tests=42
+lcb,abc398_b,True,False,308,4.83,medium atcoder tests=44
+lcb,abc398_d,True,False,18053,278.06,hard atcoder tests=43
+lcb,abc399_b,True,False,245,4.2,easy atcoder tests=44
+lcb,abc399_c,True,False,357,5.55,medium atcoder tests=43
+lcb,abc400_b,True,False,252,3.99,easy atcoder tests=44
+lcb,arc184_e,False,True,49152,927.35,hard atcoder tests=None
+lcb,arc188_c,False,False,25752,494.34,hard atcoder tests=43
+lcb,arc188_d,False,True,49152,770.6,hard atcoder tests=None
+lcb,arc189_a,False,False,44119,691.71,medium atcoder tests=42
+lcb,arc189_c,True,False,24897,383.75,hard atcoder tests=44
+lcb,arc190_a,False,False,34874,537.81,hard atcoder tests=44
+lcb,arc191_a,False,True,49152,641.46,medium atcoder tests=None
+lcb,arc191_d,False,True,49152,772.97,hard atcoder tests=None
+lcb,arc192_a,True,False,45015,846.84,medium atcoder tests=43
+lcb,arc193_d,False,True,49152,923.79,hard atcoder tests=None
+lcb,arc194_d,False,True,49152,773.11,hard atcoder tests=None
+lcb,arc195_a,True,False,1505,23.2,medium atcoder tests=43
+lcb,arc195_e,False,True,49152,770.42,hard atcoder tests=None
+lcb,arc196_c,False,True,49152,773.33,hard atcoder tests=None

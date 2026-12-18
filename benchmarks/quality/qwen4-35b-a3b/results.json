@@ -1,0 +1,196 @@
+{
+ "schema": "qwen4-public-bench.results.v1",
+ "status": "partial",
+ "tag": "full",
+ "generated": "2026-12-18T10:11:58+08:00",
+ "status_note": "The full run is still in progress: per-track items_done < items_planned means scores cover only the items finished so far. Items are started in a fixed shuffled, stratified order, so the finished items are close to a random stratified sample of the track (not the easiest or hardest ones), but an item that was in flight when a chunk was stopped is re-run later, so early partial numbers can lean slightly towards shorter items. Read the 95% intervals, they are wide at this n.",
+ "model": {
+  "name": "Qwen4-35B-A3B",
+  "quant": "Q4_K_M (GGUF, 3 shards, 30.6 GiB on disk)",
+  "mode": "thinking (reasoning_effort=high, preserve_thinking=true) per the model card"
+ },
+ "engine": {
+  "name": "llama.cpp llama-server",
+  "version": "b13056",
+  "args": "--ctx-size 131072 --parallel 2 (2 slots x 65,536 tokens; one chunk, full01, used 3 slots x 65,536 and later chunks may use 1 slot x 65,536; per-item context and sampling are identical in every case) --gpu-layers all --cache-type-k f16 --cache-type-v f16 --flash-attn on --load-mode mmap --lazy-mode on --spec-type none --cache-ram 0 --jinja"
+ },
+ "hardware": {
+  "label": "Apple M5 Max, 48 GB unified memory",
+  "cpu": "Apple M5 Max",
+  "ram_gb": 48,
+  "unified_memory": true,
+  "os": "macOS (Darwin 27.0.0)",
+  "cores": {
+   "performance": 6,
+   "efficiency": 12
+  }
+ },
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0.0,
+  "presence_penalty": 0.0,
+  "note": "model-card thinking-mode values, NOT temperature 0 and NOT a median of 3"
+ },
+ "max_tokens": {
+  "gpqa": 40960,
+  "evalplus": 32768,
+  "lcb": 49152
+ },
+ "tracks": {
+  "gpqa": {
+   "title": "GPQA Diamond (198 multiple-choice questions, 1 attempt each)",
+   "items_planned": 198,
+   "items_done": 55,
+   "complete": false,
+   "passed": 48,
+   "accuracy": 0.8727,
+   "ci95_wilson": [
+    0.7598,
+    0.937
+   ],
+   "truncated_at_token_cap": 2,
+   "no_answer_or_no_code": 2,
+   "completion_tokens": {
+    "mean": 4884,
+    "median": 1214,
+    "p90": 10143,
+    "max": 40960
+   },
+   "wall_s_per_item_with_concurrent_streams": {
+    "mean": 77.7,
+    "median": 19.0,
+    "p90": 222.76
+   },
+   "decode_tok_s_per_stream_median": 64.0,
+   "by_domain": {
+    "Biology": [
+     13,
+     18
+    ],
+    "Chemistry": [
+     17,
+     19
+    ],
+    "Physics": [
+     18,
+     18
+    ]
+   }
+  },
+  "evalplus": {
+   "title": "EvalPlus HumanEval+ (164) and MBPP+ (378), pass@1 on the extended tests",
+   "items_planned": 542,
+   "items_done": 175,
+   "complete": false,
+   "passed": 143,
+   "accuracy": 0.8171,
+   "ci95_wilson": [
+    0.7533,
+    0.8674
+   ],
+   "truncated_at_token_cap": 1,
+   "no_answer_or_no_code": 1,
+   "completion_tokens": {
+    "mean": 1505,
+    "median": 880,
+    "p90": 1758,
+    "max": 32768
+   },
+   "wall_s_per_item_with_concurrent_streams": {
+    "mean": 23.6,
+    "median": 13.53,
+    "p90": 28.46
+   },
+   "decode_tok_s_per_stream_median": 67.6,
+   "base_tests_passed": 164,
+   "by_dataset": {
+    "humaneval": {
+     "n": 87,
+     "base": 85,
+     "plus": 79
+    },
+    "mbpp": {
+     "n": 88,
+     "base": 79,
+     "plus": 64
+    }
+   }
+  },
+  "lcb": {
+   "title": "LiveCodeBench v5+v6 additions (342 newest problems, 2024-09-22..2025-04-06), pass@1",
+   "items_planned": 342,
+   "items_done": 136,
+   "complete": false,
+   "passed": 95,
+   "accuracy": 0.6985,
+   "ci95_wilson": [
+    0.6168,
+    0.7693
+   ],
+   "truncated_at_token_cap": 16,
+   "no_answer_or_no_code": 16,
+   "completion_tokens": {
+    "mean": 11604,
+    "median": 1630,
+    "p90": 49152,
+    "max": 49152
+   },
+   "wall_s_per_item_with_concurrent_streams": {
+    "mean": 187.7,
+    "median": 25.45,
+    "p90": 764.79
+   },
+   "decode_tok_s_per_stream_median": 64.6,
+   "by_difficulty": {
+    "easy": [
+     42,
+     45
+    ],
+    "medium": [
+     34,
+     46
+    ],
+    "hard": [
+     19,
+     45
+    ]
+   }
+  }
+ },
+ "measured_resources": {
+  "samples": 3191,
+  "chunks": [
+   "fullB01",
+   "fullB02",
+   "fullB03",
+   "full01"
+  ],
+  "server_rss_gib_max": 34.74,
+  "server_phys_footprint_gib_max": 6.05,
+  "metal_gpu_in_use_gib_max": 26.97,
+  "system_memory_level_min": 26,
+  "swap_gib_max": 1.52,
+  "note": "RSS includes file-backed (mmap) weight pages that the OS can drop; phys_footprint is the non-reclaimable part. The model files total 30.6 GiB. System level is macOS memory-free %, 30 = the scheduler's 'warn' line."
+ },
+ "single_stream_decode": {
+  "source": "pilotB-server.log",
+  "n": 18,
+  "median_tok_s": 85.7
+ },
+ "deviations_and_caveats": [
+  "Not comparable to leaderboards: temperature 1.0 single sample, 2-3 concurrent streams, Q4_K_M quantisation, local llama.cpp.",
+  "LiveCodeBench uses only the 342 newest problems (v5+v6 additions); they predate the model, so contamination cannot be ruled out.",
+  "EvalPlus: HumanEval/32 cannot pass in stock EvalPlus (upstream bug) and is kept for comparability; see NOTES-upstream-quirks.md.",
+  "Generated code is run in a macOS Seatbelt sandbox (no network, writes only to a scratch dir, memory/process watchdog).",
+  "GPQA Diamond: options shuffled deterministically per question; a response cut off at the token cap or without 'Answer: X' counts as wrong.",
+  "BrowseComp-Plus and Terminal-Bench are NOT in this bundle (not yet run on the model)."
+ ],
+ "files_sha256": {
+  "raw/gpqa.jsonl": "c70ad6452291968805f7a7929b658d6448a2c6011eda32f2724ecdfe13a54e44",
+  "raw/evalplus.jsonl": "acfd34bb94eebca2d1edd4cc1dd08693a49adcd8364929b3c7a4dbb5b9afa0c0",
+  "raw/lcb.jsonl": "ba64c07a4dcfd2198fa0ea879ba6e097bf05f9c3acd1085c50e53f7e69d49e82"
+ },
+ "code": "lab/qwen4-public-bench (runners *_run.py, graders, sandbox.py); raw data on this machine under results/ with a copy on T9"
+}
